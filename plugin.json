@@ -1,0 +1,12 @@
+{
+  "name": "esper",
+  "displayName": "Esper",
+  "version": "2.4.0",
+  "description": "Two focused workspaces for Antigravity: Esper Docs (reading library & editorial viewer for Docs, Markdown, and PDFs) and Esper Canvas (multi-artboard UI design studio).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Design a desktop app mockup in Esper Canvas",
+    "Write a design system doc in Esper Docs",
+    "Open this HTML mockup file in Esper Canvas"
+  ]
+}
