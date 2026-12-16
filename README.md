@@ -17,7 +17,7 @@ Two focused MCP App workspaces for **Google Antigravity**:
 Clone into your Antigravity plugins directory and install dependencies:
 
 ```bash
-git clone https://github.com/vristyboy-spec/esper.git ~/.gemini/config/plugins/esper
+git clone https://github.com/DEV1NR/esper.git ~/.gemini/config/plugins/esper
 cd ~/.gemini/config/plugins/esper
 npm install
 ```
@@ -25,7 +25,7 @@ npm install
 On Windows PowerShell:
 
 ```powershell
-git clone https://github.com/vristyboy-spec/esper.git "$env:USERPROFILE\.gemini\config\plugins\esper"
+git clone https://github.com/DEV1NR/esper.git "$env:USERPROFILE\.gemini\config\plugins\esper"
 cd "$env:USERPROFILE\.gemini\config\plugins\esper"
 npm install
 ```
